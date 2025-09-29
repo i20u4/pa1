@@ -1,0 +1,78 @@
+body{
+    background-image: url(img/fondo.jpg);
+}
+#Contenedor{
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+}
+#Cabecera{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+}
+#Cabecera img{
+    border-radius: 50%;
+    width: 10%;
+}
+#Cabecera h1{
+    background-color: aliceblue;
+    color: rgb(64, 150, 225);
+    text-shadow: 2px 2px lightgray;
+}
+#Cuerpo_Definicion{
+    border:2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+#Cuerpo_Caracteristicas{
+    border:2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: stretch;
+}
+.Articulo{
+    border:2px solid rgb(194, 198, 195);
+    margin: 20px;
+    text-align: center;
+    padding: 15px;
+    flex:1;
+    box-sizing: border-box; 
+}
+.Articulo img{
+    width: 20%;
+}
+#Imagen{
+    text-align: center;
+    margin: 20px;
+}
+#Imagen img{
+    width: 30%;
+    box-shadow: 10px 10px 3px lightslategray;
+}
+.html{
+    background-color: #ec5151;
+    border: 2px solid #ec5151;
+    color: white;
+}
+.css{
+    background-color: #51c0ec;
+    border: 2px solid #51c0ec;
+    color: white;
+}
+.js{
+    background-color: #51eca4;
+    border: 2px solid #51eca4;
+    color: white;
+}
+#Final{
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 5px 5px 3px lightslategray;
+    width: 80%;
+    text-align: center;
+}
